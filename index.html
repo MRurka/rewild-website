@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rewild — Grow from seed. Without the guesswork.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rewild-dark': '#103638',
+                        'rewild-green': '#54a17f',
+                        'rewild-sage': '#9ebc9e',
+                        'rewild-cream': '#fffaf3',
+                        'rewild-beige': '#f1eee8',
+                        'rewild-muted': '#708688',
+                        'rewild-border': '#e2e5d5',
+                        'rewild-light': '#fffeef',
+                    },
+                    fontFamily: {
+                        serif: ['Libre Baskerville', 'Georgia', 'serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-rewild-cream font-sans text-rewild-dark">
+
+    <!-- Nav -->
+    <nav class="bg-white border-b border-rewild-border">
+        <div class="max-w-[1280px] mx-auto px-6 flex items-center justify-between h-[72px]">
+            <a href="index.html" class="font-serif font-bold text-2xl text-rewild-dark">Rewild</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero -->
+        <section class="bg-white overflow-hidden">
+            <div class="max-w-[1280px] mx-auto px-6 pt-24 pb-16 lg:pt-32 lg:pb-20">
+                <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-12">
+                    <!-- Hero text -->
+                    <div class="flex-1 max-w-xl">
+                        <h2 class="font-serif font-bold text-5xl lg:text-7xl leading-[1.15] text-rewild-dark">
+                            Grow from seed. Without the guesswork.
+                        </h2>
+                        <p class="mt-8 text-xl leading-relaxed text-rewild-muted max-w-lg">
+                            Get a personalized growing schedule for your climate — so you just show up and garden.
+                        </p>
+                    </div>
+                    <!-- App preview -->
+                    <div class="flex-1 flex justify-center lg:justify-end">
+                        <img src="assets/rewild-garden-app-preview.png" alt="Rewild garden app preview" class="w-[320px] rounded-[53px] shadow-2xl">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section id="features" class="px-6 lg:px-20 py-16 lg:py-20">
+            <div class="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-3xl shadow-sm p-8 min-h-[284px]">
+                    <div class="w-14 h-14 rounded-full bg-rewild-beige flex items-center justify-center">
+                        <i data-lucide="map-pin" class="w-7 h-7 text-rewild-dark"></i>
+                    </div>
+                    <h3 class="mt-6 text-xl font-bold text-rewild-dark">Personalized to your climate</h3>
+                    <p class="mt-4 text-base leading-relaxed text-rewild-dark">
+                        Enter your location. We calculate your frost dates and build a schedule around your actual growing season.
+                    </p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white rounded-3xl shadow-sm p-8 min-h-[284px]">
+                    <div class="w-14 h-14 rounded-full bg-rewild-beige flex items-center justify-center">
+                        <i data-lucide="calendar-check" class="w-7 h-7 text-rewild-dark"></i>
+                    </div>
+                    <h3 class="mt-6 text-xl font-bold text-rewild-dark">Every step, dated and ready</h3>
+                    <p class="mt-4 text-base leading-relaxed text-rewild-dark">
+                        From starting seeds indoors to transplanting to harvest — each task lands on your calendar at exactly the right time.
+                    </p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white rounded-3xl shadow-sm p-8 min-h-[284px]">
+                    <div class="w-14 h-14 rounded-full bg-rewild-beige flex items-center justify-center">
+                        <i data-lucide="book-open" class="w-7 h-7 text-rewild-dark"></i>
+                    </div>
+                    <h3 class="mt-6 text-xl font-bold text-rewild-dark">Built for seed starters</h3>
+                    <p class="mt-4 text-base leading-relaxed text-rewild-dark">
+                        Not a generic plant care app. Real agronomic data behind every schedule, built specifically for growing from seed.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA — hidden for now, see tasks/debt-backlog.md -->
+        <!--
+        <section id="early-access" class="bg-rewild-dark">
+            <div class="max-w-[1280px] mx-auto px-6 py-24 text-center">
+                <h2 class="font-serif text-4xl lg:text-5xl text-rewild-light">Get ready for spring 2026.</h2>
+                <p class="mt-6 text-lg lg:text-xl text-rewild-light max-w-2xl mx-auto leading-relaxed">
+                    Join the early access list and be the first to plan your growing season with Rewild.
+                </p>
+                <form class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 max-w-xl mx-auto" onsubmit="return false;">
+                    <input
+                        type="email"
+                        placeholder="Enter your email"
+                        class="w-full sm:flex-1 px-6 py-4 rounded-full text-base text-rewild-dark placeholder:text-rewild-dark/50 focus:outline-none focus:ring-2 focus:ring-rewild-sage"
+                    >
+                    <button type="submit" class="w-full sm:w-auto bg-rewild-sage text-rewild-dark font-bold text-base px-8 py-4 rounded-full hover:bg-opacity-90 transition-colors">
+                        Join
+                    </button>
+                </form>
+            </div>
+        </section>
+        -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-rewild-cream border-t border-rewild-border">
+        <div class="max-w-[1280px] mx-auto px-6 py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <a href="index.html" class="font-serif font-bold text-xl text-rewild-dark">Rewild</a>
+                <div class="flex items-center gap-6 text-sm text-rewild-muted">
+                    <a href="privacy-policy.html" class="hover:text-rewild-dark transition-colors">Privacy Policy</a>
+                    <a href="terms-of-service.html" class="hover:text-rewild-dark transition-colors">Terms of Service</a>
+                    <a href="mailto:support@getrewild.app" class="hover:text-rewild-dark transition-colors">Contact</a>
+                </div>
+            </div>
+            <p class="mt-8 text-sm text-rewild-muted text-center">
+                &copy; <span id="year"></span> Rewild. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Dynamic year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
