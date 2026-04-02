@@ -173,3 +173,4 @@ Email: support@getrewild.app
 ---
 
 *This privacy policy was last reviewed on April 2, 2026.*
+
