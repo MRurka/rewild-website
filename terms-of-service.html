@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <script>
         tailwind.config = {
             theme: {
@@ -30,6 +31,29 @@
             }
         }
     </script>
+    <style>
+        /* Markdown content styling */
+        #content h1 { font-family: 'Libre Baskerville', Georgia, serif; font-weight: 700; font-size: 2.25rem; line-height: 2.5rem; color: #103638; }
+        #content h2 { font-weight: 700; font-size: 1.25rem; margin-top: 2.5rem; margin-bottom: 0.75rem; color: #103638; }
+        #content h3 { font-weight: 600; font-size: 1.125rem; margin-top: 1.5rem; margin-bottom: 0.5rem; color: #103638; }
+        #content p { margin-top: 0.75rem; color: #103638; }
+        #content ul { margin-top: 0.75rem; list-style-type: disc; list-style-position: inside; color: rgba(16, 54, 56, 0.8); }
+        #content ul li { margin-top: 0.5rem; }
+        #content strong { font-weight: 600; color: #103638; }
+        #content a { color: #54a17f; text-decoration: none; }
+        #content a:hover { text-decoration: underline; }
+        #content em { font-style: italic; color: #708688; font-size: 0.875rem; }
+        #content hr { border: none; margin: 2.5rem 0; }
+        #content table { width: 100%; font-size: 0.875rem; border-collapse: collapse; margin-top: 1rem; }
+        #content thead tr { border-bottom: 1px solid #e2e5d5; }
+        #content thead th { text-align: left; padding: 0.75rem 1rem 0.75rem 0; font-weight: 600; }
+        #content tbody tr { border-bottom: 1px solid rgba(226, 229, 213, 0.5); }
+        #content tbody td { padding: 0.75rem 1rem 0.75rem 0; color: rgba(16, 54, 56, 0.8); }
+
+        @media (min-width: 1024px) {
+            #content h1 { font-size: 3rem; line-height: 1; }
+        }
+    </style>
 </head>
 <body class="bg-rewild-cream font-sans text-rewild-dark">
 
@@ -46,162 +70,8 @@
     </nav>
 
     <main class="bg-white">
-        <div class="max-w-3xl mx-auto px-6 py-16 lg:py-24">
-            <h1 class="font-serif font-bold text-4xl lg:text-5xl text-rewild-dark">Terms of Service</h1>
-            <p class="mt-2 text-lg text-rewild-muted">Rewild — Garden Planning App</p>
-            <p class="mt-1 text-sm text-rewild-muted">Last updated: March 28, 2026</p>
-
-            <div class="mt-12 space-y-10 text-base leading-relaxed text-rewild-dark">
-
-                <!-- Agreement -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Agreement to These Terms</h2>
-                    <p>These Terms of Service ("Terms") are a legally binding agreement between you ("you" or "your") and Michael Rurka ("we," "us," or "our"), the independent developer of the Rewild mobile application ("the App"). Together with any related services we provide, the App is referred to as the "Services."</p>
-                    <p class="mt-3">By downloading, installing, or using the App, you agree to be bound by these Terms. If you do not agree, do not use the Services.</p>
-                    <p class="mt-3">We may update these Terms from time to time. When we do, we will revise the "Last updated" date above. Your continued use of the Services after any changes constitutes acceptance of the updated Terms.</p>
-                    <p class="mt-3">You must be at least 18 years old (or the age of majority in your jurisdiction) to use the Services. By using the App, you represent that you meet this requirement.</p>
-                </section>
-
-                <!-- Our Services -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Our Services</h2>
-                    <p>Rewild is a garden planning app that helps you plan, schedule, and manage your garden based on your location, growing zone, and frost dates. The App provides planting schedules, task reminders, and plant information to support your gardening activities.</p>
-                    <p class="mt-3">The information provided through the Services — including planting dates, care instructions, and growing recommendations — is for general informational purposes only. It should not be relied upon as professional agricultural, horticultural, or scientific advice. Growing conditions vary significantly by location, microclimate, soil, and season. We do not guarantee any particular gardening outcomes.</p>
-                </section>
-
-                <!-- Your Account -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Your Account</h2>
-                    <p>To use certain features of the App, you must create an account. You agree to provide accurate information during registration and to keep your login credentials secure. You are responsible for all activity that occurs under your account.</p>
-                    <p class="mt-3">If you suspect unauthorized access to your account, please contact us immediately at <a href="mailto:support@getrewild.app" class="text-rewild-green hover:underline">support@getrewild.app</a>.</p>
-                    <p class="mt-3">We reserve the right to suspend or terminate your account if you violate these Terms.</p>
-                </section>
-
-                <!-- Acceptable Use -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Acceptable Use</h2>
-                    <p>You agree to use the Services only for their intended purpose — personal garden planning. You agree not to:</p>
-                    <ul class="mt-3 list-disc list-inside space-y-2 text-rewild-dark/80">
-                        <li>Use the Services for any unlawful purpose or in violation of any applicable law or regulation.</li>
-                        <li>Attempt to gain unauthorized access to the Services, other user accounts, or any related systems or networks.</li>
-                        <li>Interfere with or disrupt the integrity or performance of the Services.</li>
-                        <li>Reverse engineer, decompile, or disassemble any part of the App, except as permitted by applicable law.</li>
-                        <li>Use automated means (bots, scrapers, or similar tools) to access the Services.</li>
-                        <li>Use the Services to transmit any malicious code, viruses, or harmful content.</li>
-                        <li>Reproduce, distribute, or create derivative works from the App or its content without our written permission.</li>
-                        <li>Use the Services for any commercial purpose without our prior consent.</li>
-                    </ul>
-                </section>
-
-                <!-- Feedback -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Feedback</h2>
-                    <p>If you submit feedback, suggestions, or ideas through the App or by contacting us ("Feedback"), you grant us a non-exclusive, royalty-free, perpetual, worldwide license to use, modify, and incorporate that Feedback into the Services without obligation or compensation to you. You retain ownership of your Feedback, but we are free to use it as we see fit.</p>
-                </section>
-
-                <!-- Intellectual Property -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Intellectual Property</h2>
-                    <p>The App and its content — including the design, code, text, graphics, plant data, logos, and trademarks — are owned by us or our licensors and are protected by copyright, trademark, and other intellectual property laws.</p>
-                    <p class="mt-3">We grant you a limited, non-exclusive, non-transferable, revocable license to download and use the App on a device you own or control, strictly for personal, non-commercial use in accordance with these Terms.</p>
-                    <p class="mt-3">This license does not give you any ownership interest in the App or its content.</p>
-                </section>
-
-                <!-- Mobile Application License -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Mobile Application License</h2>
-                    <p>When you download the App from the Apple App Store or Google Play Store (each an "App Distributor"), the following additional terms apply:</p>
-                    <ul class="mt-3 list-disc list-inside space-y-2 text-rewild-dark/80">
-                        <li>The license granted to you is limited to a non-transferable license to use the App on a device running Apple iOS or Android, in accordance with the applicable App Distributor's terms of service.</li>
-                        <li>We, not the App Distributor, are responsible for the App and its content. The App Distributor has no obligation to provide maintenance, support, or warranty services for the App.</li>
-                        <li>In the event of any failure of the App to conform to any applicable warranty, you may notify the App Distributor, which may refund the purchase price (if any). To the maximum extent permitted by law, the App Distributor has no other warranty obligation with respect to the App.</li>
-                        <li>You represent that you are not located in a country subject to a US or Canadian government embargo, and that you are not on any government list of prohibited or restricted parties.</li>
-                        <li>You acknowledge that the App Distributors are third-party beneficiaries of these Terms and may enforce them against you.</li>
-                    </ul>
-                </section>
-
-                <!-- Purchases and Payment -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Purchases and Payment</h2>
-                    <p>The App is currently free to use. We may introduce paid features, subscriptions, or in-app purchases in the future.</p>
-                    <p class="mt-3">If and when paid features are introduced, the following terms will apply:</p>
-                    <ul class="mt-3 list-disc list-inside space-y-2 text-rewild-dark/80">
-                        <li>Prices will be displayed in the App and processed through the applicable App Distributor (Apple App Store or Google Play Store).</li>
-                        <li>You agree to pay all applicable fees and taxes associated with your purchases.</li>
-                        <li>Subscription renewals and cancellation policies will be governed by the App Distributor's terms and clearly communicated within the App.</li>
-                        <li>We reserve the right to change pricing at any time, with notice provided through the App.</li>
-                    </ul>
-                </section>
-
-                <!-- Service Availability -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Service Availability</h2>
-                    <p>We strive to keep the Services available and reliable, but we do not guarantee uninterrupted or error-free access. The Services may be temporarily unavailable due to maintenance, updates, or circumstances beyond our control.</p>
-                    <p class="mt-3">We reserve the right to modify, suspend, or discontinue any part of the Services at any time, with or without notice. We are not liable to you for any modification, suspension, or discontinuance of the Services.</p>
-                </section>
-
-                <!-- Privacy -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Privacy</h2>
-                    <p>Your use of the Services is also governed by our <a href="privacy-policy.html" class="text-rewild-green hover:underline">Privacy Policy</a>, which describes how we collect, use, and protect your personal information. By using the Services, you consent to the practices described in the Privacy Policy.</p>
-                </section>
-
-                <!-- Disclaimer of Warranties -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Disclaimer of Warranties</h2>
-                    <p class="uppercase text-sm leading-relaxed">The Services are provided "as is" and "as available," without warranties of any kind, whether express or implied. To the fullest extent permitted by law, we disclaim all warranties, including but not limited to the implied warranties of merchantability, fitness for a particular purpose, and non-infringement.</p>
-                    <p class="uppercase text-sm leading-relaxed mt-3">We do not warrant that the Services will be uninterrupted, secure, or error-free, or that any information provided through the Services (including planting dates, frost dates, and growing recommendations) will be accurate or reliable. Gardening outcomes depend on many factors beyond our control.</p>
-                </section>
-
-                <!-- Limitation of Liability -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Limitation of Liability</h2>
-                    <p class="uppercase text-sm leading-relaxed">To the fullest extent permitted by law, we shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits, data, or goodwill, arising from or related to your use of the Services, even if we have been advised of the possibility of such damages.</p>
-                    <p class="uppercase text-sm leading-relaxed mt-3">Our total liability to you for any claims arising from or related to these Terms or the Services shall not exceed the amount you have paid us in the twelve (12) months preceding the claim, or $50 CAD, whichever is greater.</p>
-                </section>
-
-                <!-- Indemnification -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Indemnification</h2>
-                    <p>You agree to indemnify and hold us harmless from any claims, damages, losses, or expenses (including reasonable legal fees) arising from: (a) your use of the Services, (b) your violation of these Terms, or (c) your violation of any rights of a third party.</p>
-                </section>
-
-                <!-- Governing Law -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Governing Law and Dispute Resolution</h2>
-                    <p>These Terms are governed by the laws of the Province of Quebec and the federal laws of Canada applicable therein, without regard to conflict-of-law principles.</p>
-                    <p class="mt-3">Before initiating any formal proceedings, you agree to first contact us at <a href="mailto:support@getrewild.app" class="text-rewild-green hover:underline">support@getrewild.app</a> and attempt to resolve any dispute informally for at least 30 days.</p>
-                    <p class="mt-3">If a dispute cannot be resolved informally, it shall be submitted to the exclusive jurisdiction of the courts of the Province of Quebec, District of Montreal.</p>
-                </section>
-
-                <!-- Termination -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Termination</h2>
-                    <p>We may suspend or terminate your access to the Services at any time, for any reason, including for violation of these Terms. Upon termination, your right to use the Services ceases immediately.</p>
-                    <p class="mt-3">You may stop using the Services and delete your account at any time. Provisions of these Terms that by their nature should survive termination will survive, including intellectual property, disclaimers, limitations of liability, indemnification, and governing law.</p>
-                </section>
-
-                <!-- Severability -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Severability</h2>
-                    <p>If any provision of these Terms is found to be unenforceable or invalid, that provision will be limited or eliminated to the minimum extent necessary, and the remaining provisions will remain in full force and effect.</p>
-                </section>
-
-                <!-- Entire Agreement -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Entire Agreement</h2>
-                    <p>These Terms, together with the <a href="privacy-policy.html" class="text-rewild-green hover:underline">Privacy Policy</a>, constitute the entire agreement between you and us regarding the Services and supersede any prior agreements or understandings.</p>
-                </section>
-
-                <!-- Contact Us -->
-                <section>
-                    <h2 class="font-bold text-xl mb-3">Contact Us</h2>
-                    <p>If you have any questions about these Terms, please contact:</p>
-                    <p class="mt-2"><strong>Michael Rurka</strong><br>Email: <a href="mailto:support@getrewild.app" class="text-rewild-green hover:underline">support@getrewild.app</a></p>
-                </section>
-
-                <p class="text-sm text-rewild-muted italic">These Terms of Service were last reviewed on March 28, 2026.</p>
-            </div>
+        <div class="max-w-3xl mx-auto px-6 py-16 lg:py-24 text-base leading-relaxed">
+            <div id="content">Loading...</div>
         </div>
     </main>
 
@@ -224,6 +94,10 @@
 
     <script>
         document.getElementById('year').textContent = new Date().getFullYear();
+        fetch('docs/terms-of-service.md')
+            .then(r => r.text())
+            .then(md => { document.getElementById('content').innerHTML = marked.parse(md); })
+            .catch(() => { document.getElementById('content').textContent = 'Unable to load content.'; });
     </script>
 </body>
 </html>
