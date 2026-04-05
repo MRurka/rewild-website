@@ -2,7 +2,7 @@
 
 **Rewild — Garden Planning App**
 
-**Last updated:** April 2, 2026
+**Last updated:** April 5, 2026
 
 ---
 
@@ -22,7 +22,7 @@ By using Rewild, you agree to the collection and use of information as described
 
 - **Account information:** When you create an account, we collect your email address and password (managed securely through our authentication provider, Supabase). You may also sign in using Apple Sign-In or Google Sign-In, in which case we receive your name and email address from the provider. We do not receive or store your Apple or Google password.
 - **Location data:** During onboarding, you provide your general location (city or postal/ZIP code) so we can determine your growing zone and frost dates. We store the latitude and longitude coordinates corresponding to your selected location for as long as your account is active, so we can recalculate frost dates if needed. We do not track your real-time location or collect GPS data on an ongoing basis.
-- **Preferences:** Your unit preferences (metric or imperial, per measurement category), indoor/outdoor starting preference, and language preference, which are stored to personalize your experience.
+- **Preferences:** Your unit preferences (metric or imperial for temperature, depth, height, and spacing), indoor/outdoor starting preference, and language preference, which are stored to personalize your experience.
 - **Feedback:** If you submit feedback through the App, we collect the content of your message. If you are signed in, your feedback is linked to your account so we can follow up; otherwise it is stored anonymously.
 
 ### Information Collected Automatically
@@ -172,5 +172,5 @@ Email: support@getrewild.app
 
 ---
 
-*This privacy policy was last reviewed on April 2, 2026.*
+*This privacy policy was last reviewed on April 5, 2026.*
 
